@@ -3,6 +3,8 @@ import dotenv from "dotenv";
 import cors from "cors";
 import helmet from "helmet";
 
+import {EventRoute} from "./routes/event.route.js";
+import {PhotoRoute} from "../src/routes/photo.route.js";
 
 dotenv.config();
 
@@ -15,6 +17,8 @@ app.use(cors({
 }));
 app.use(express.json({limit:"50mb"}));
 
+app.use('api/event',EventRoute);
+app.use('api/photo',PhotoRoute);
 app.get('/health',(req,res)=>{
     res.json({status:"ok"})
 })
