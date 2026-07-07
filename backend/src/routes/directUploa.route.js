@@ -1,11 +1,19 @@
-import Router from 'express'
-import {sentCreateSignature
-,completeDirectUpload} from '../controllers/directUploadPhoto.controller.js'
+import { Router } from "express";
+import {
+  sendCreateSignature,
+  completeDirectUpload,
+} from "../controllers/directUploadPhoto.controller.js";
+import { uploadLimiter } from "../middleware/rate-limit.middleware.js";
+export const directUploadRoute = Router();
 
-export const DirectUploadRoute= Router();
-
-const route= DirectUploadRoute;
-
-route.post('/:slug/photo/signature',sentCreateSignature
+directUploadRoute.post(
+  "/:slug/photo/signature",
+  uploadLimiter,
+  sendCreateSignature
 );
-route.post('/:slug/photo/complete',completeDirectUpload)
+
+directUploadRoute.post(
+  "/:slug/photo/complete",
+  uploadLimiter,
+  completeDirectUpload
+);

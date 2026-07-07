@@ -1,3 +1,5 @@
+import multer from 'multer'
+
 const expectedType= new Set(["image/jpeg"]);
 
 const storage= multer.memoryStorage();
@@ -7,7 +9,9 @@ export const uploadPhoto= multer({storage,
     fileFilter:(req,file,cd)=>{
         if(!expectedType.has(file.mimetype))
         {
-            return cd(null,false)
+             const error = new Error("Only JPG, PNG and WEBP images are allowed");
+      error.statusCode = 400;
+      return cb(error);
         }
         cd(null,true)
     }

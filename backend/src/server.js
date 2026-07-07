@@ -11,7 +11,7 @@ dotenv.config();
 async function startServer () {
      await connectDB(process.env.MONGODB_URI)
      configCloudinary()
-     getRedisClient()
+     await getRedisClient()
     app.listen(process.env.PORT, () => {
        
         console.log(`Server running on port ${process.env.PORT}`);

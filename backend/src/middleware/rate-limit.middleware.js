@@ -1,4 +1,4 @@
-import rateLimiter from 'express-rate-limiter'
+import { rateLimit } from 'express-rate-limit'
 export const publicGalleryLimit=rateLimiter(
     {
         windowMS:60*1000,
