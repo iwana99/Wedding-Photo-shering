@@ -1,9 +1,9 @@
 import Router from 'express'
-import {GetAllPhoto,DeletePhoto} from '../controllers/photo.controller.js'
+import {getAllPhotos,DeletePhoto} from '../controllers/photo.controller.js'
 export const PhotoRoute= Router();
 
 const route= PhotoRoute;
 
 
-route.get('/getAll',GetAllPhoto)
+route.get("/:slug/photos", getAllPhotos);
 route.delete('/delete/:id',DeletePhoto)

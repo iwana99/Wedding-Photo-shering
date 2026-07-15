@@ -9,7 +9,7 @@ const eventSchema= new mongoose.Schema({
         lowercase:true,
         
     },
-    eventNames:{type:String,trim:true},
+    coupleNames:{type:String,trim:true},
     date:{type:Date,required:true},
     ownerId:{type:String,required:true,index:true},
     isPrivate:{
@@ -27,4 +27,5 @@ const eventSchema= new mongoose.Schema({
    
 },{timestamps:true})
 
-export const Event= mongoose.models.Event || mongoose.model("Event",eventSchema);
+ const Event= mongoose.models.Event || mongoose.model("Event",eventSchema);
+export default Event

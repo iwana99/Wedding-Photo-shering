@@ -1,15 +1,15 @@
 import { Router } from "express";
 import {
-  sendCreateSignature,
+  sentCreateSignature,
   completeDirectUpload,
-} from "../controllers/directUploadPhoto.controller.js";
+} from "../controllers/directUploadPhoto.controller.js"
 import { uploadLimiter } from "../middleware/rate-limit.middleware.js";
 export const directUploadRoute = Router();
 
 directUploadRoute.post(
   "/:slug/photo/signature",
   uploadLimiter,
-  sendCreateSignature
+  sentCreateSignature
 );
 
 directUploadRoute.post(
