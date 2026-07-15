@@ -3,7 +3,7 @@ import mongoose from 'mongoose'
 const photoSchema= new mongoose.Schema({
 
     eventId:{
-        type:mongoose.Types.ObjectId(),
+        type: mongoose.Types.ObjectId,
         ref:"Event",
         require:true,
         index:true
@@ -42,4 +42,6 @@ const photoSchema= new mongoose.Schema({
 },{timestamps:true})
 
 
-export const Photo= mongoose.models.Photo||mongoose.model("Photo",photoSchema)
+const Photo= mongoose.models.Photo||mongoose.model("Photo",photoSchema)
+
+export default Photo

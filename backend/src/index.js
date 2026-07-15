@@ -5,6 +5,8 @@ import helmet from "helmet";
 
 import {EventRoute} from "./routes/event.route.js";
 import {PhotoRoute} from "./routes/photo.route.js";
+import {directUploadRoute} from './routes/directUpload.route.js'
+
 
 dotenv.config();
 
@@ -17,8 +19,9 @@ app.use(cors({
 }));
 app.use(express.json({limit:"50mb"}));
 
-app.use('/api/event',EventRoute);
+app.use('/api/events',EventRoute);
 app.use('/api/photo',PhotoRoute);
+app.use('/api/upload',directUploadRoute)
 app.get('/health',(req,res)=>{
     res.json({status:"ok"})
 })

@@ -3,10 +3,10 @@ import {v2 as cloudinary} from 'cloudinary'
 
 dotenv.config()
 export const createCloudinarySignature=({folder})=>{
-    const timeStamp= Math.round(Date.now()/1000);
+    const timestamp= Math.round(Date.now()/1000);
 
     const paramsToSignature={
-        timeStamps,folder
+        timestamp,folder
     }
 
     const signature=cloudinary.utils.api_sign_request(
@@ -14,10 +14,10 @@ export const createCloudinarySignature=({folder})=>{
     process.env.CLOUDINARY_SECRET);
 
     return {
-        timeStamp,
+        timestamp,
         folder,
         signature,
-       api_key: process.env.CLOUDINARY_KEY,
+       apiKey: process.env.CLOUDINARY_KEY,
        cloudName: process.env.CLOUDINARY_NAME
       
 

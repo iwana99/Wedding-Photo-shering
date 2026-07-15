@@ -1,19 +1,19 @@
 import { rateLimit } from 'express-rate-limit'
-export const publicGalleryLimit=rateLimiter(
+export const publicGalleryLimit=rateLimit(
     {
-        windowMS:60*1000,
+        windowMs:60*1000,
         max:120,
-        standardHeader:true,
-        legacyHeader:false,
+        standardHeaders:true,
+        legacyHeaders:false,
         message:{message:"Too many requests,please try later again"}
     }
 )
-export const uploadLimiter=rateLimiter(
+export const uploadLimiter=rateLimit(
     {
-        windowMS:60*1000,
+        windowMs:60*1000,
         max:10,
-        standardHeader:true,
-        legacyHeader:false,
+        standardHeaders:true,
+        legacyHeaders:false,
         message:{
             message:"Too many uploads, try later again, max uploads is 10"
         }
