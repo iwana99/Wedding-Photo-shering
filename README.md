@@ -29,21 +29,6 @@ Fotografije se čuvaju na Cloudinary-ju, dok se podaci o događajima i fotografi
 - Zaštita host ruta i backend zahteva
 
 
-## React Router konfiguracija
-
-
-<Routes>
-  <Route path="/:slug" element={<Home />} />
-  <Route path="/loading" element={<LoadingState />} />
-  <Route path="/error" element={<ErrorState onRetry={handleRetry} />} />
-  <Route path="/photo/:slug/photos" element={<GalleryPhoto />} />
-  <Route path="/upload/:slug/photo" element={<UploadPhoto />} />
-  <Route path="/host" element={<Host />} />
-  <Route path="/hostHome" element={<HostHome />} />
-  <Route path="/host/events/:eventId" element={<EventListPhoto />} />
-</Routes>
-
-
 ## Tok rada aplikacije
 
 ### Gost
