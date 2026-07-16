@@ -17,6 +17,9 @@ Fotografije se čuvaju na Cloudinary-ju, dok se podaci o događajima i fotografi
 - Preuzimanje fotografije direktno sa Cloudinary CDN-a
 - Unos koda događaja kada je događaj privatan
 
+ <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/55c1d59b-54c9-4827-b5d9-e51bde782c67" />
+
+
 ### Za hosta
 
 - Prijava i odjava preko Clerk autentifikacije
