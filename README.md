@@ -55,36 +55,6 @@ browser
 
 
 
-##  ⚙️ Struktura projekta
-
-
-Wedding-photo-sharing/
-├── backend/
-│   ├── src/
-│   │   ├── config/
-│   │   ├── controllers/
-│   │   ├── middleware/
-│   │   ├── models/
-│   │   ├── routes/
-│   │   └── index.js
-│   ├── .env
-│   └── package.json
-│
-├── frontend/
-│   ├── src/
-│   │   ├── assets/
-│   │   ├── hooks/
-│   │   ├── lib/
-│   │   ├── pages/
-│   │   │   └── Host/
-│   │   ├── App.jsx
-│   │   └── main.jsx
-│   ├── .env
-│   └── package.json
-│
-└── README.md
-
-
 ##  🚀 Pokretanje projekta
 
 ### 1. Kloniranje repozitorijuma
