@@ -17,7 +17,8 @@ Fotografije se čuvaju na Cloudinary-ju, dok se podaci o događajima i fotografi
 - Preuzimanje fotografije direktno sa Cloudinary CDN-a
 - Unos koda događaja kada je događaj privatan
 
- <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/55c1d59b-54c9-4827-b5d9-e51bde782c67" />
+<img width="1920" height="788" alt="Screenshot (1133)" src="https://github.com/user-attachments/assets/b0c08f81-8688-402a-8467-6aad2d7520f4" />
+
 
 
 ### Za hosta
@@ -30,6 +31,9 @@ Fotografije se čuvaju na Cloudinary-ju, dok se podaci o događajima i fotografi
 - Pregled svih fotografija određenog događaja
 - Brisanje događaja uz potvrdu
 - Zaštita host ruta i backend zahteva
+
+  <img width="1920" height="780" alt="Screenshot (1134)" src="https://github.com/user-attachments/assets/740f5c8c-325d-4b11-a733-631f501a4165" />
+
 
 
 ## Tok rada aplikacije
