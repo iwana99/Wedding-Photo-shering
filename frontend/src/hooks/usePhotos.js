@@ -18,5 +18,35 @@ export const usePhotos= create((set)=>({
                 loading:false
             })
         }
-    }
+    },getAllPhotosFromEvent: async (eventId, token) => {
+  try {
+    set({
+      loading: true,
+      error: null,
+    });
+
+    const { data } = await api.get(
+      `/api/events/${eventId}`,
+      {
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      }
+    );
+
+    set({
+      photos: data.photos ?? [],
+      loading: false,
+    });
+  } catch (error) {
+    set({
+      photos: [],
+      loading: false,
+      error:
+        error.response?.data?.message ||
+        error.message ||
+        "Greška pri učitavanju fotografija",
+    });
+  }
+},
 }))

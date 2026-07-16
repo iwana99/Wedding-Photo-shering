@@ -6,7 +6,7 @@ import helmet from "helmet";
 import {EventRoute} from "./routes/event.route.js";
 import {PhotoRoute} from "./routes/photo.route.js";
 import {directUploadRoute} from './routes/directUpload.route.js'
-
+import { clerkMiddleware } from "@clerk/express";
 
 dotenv.config();
 
@@ -18,6 +18,7 @@ app.use(cors({
     credentials:true
 }));
 app.use(express.json({limit:"50mb"}));
+app.use(clerkMiddleware());
 
 app.use('/api/events',EventRoute);
 app.use('/api/photo',PhotoRoute);
