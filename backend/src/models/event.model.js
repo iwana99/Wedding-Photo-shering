@@ -9,7 +9,7 @@ const eventSchema= new mongoose.Schema({
         lowercase:true,
         
     },
-    coupleNames:{type:String,trim:true},
+    coupleName:{type:String,trim:true},
     date:{type:Date,required:true},
     ownerId:{type:String,required:true,index:true},
     isPrivate:{

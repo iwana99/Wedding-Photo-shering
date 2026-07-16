@@ -58,7 +58,7 @@ const UploadPhoto = ({ slug }) => {
       >
         <div>
           <label
-            htmlFor="uploadCode"
+            
             className="mb-1 block text-sm font-medium text-gray-700"
           >
             Event code
@@ -78,7 +78,7 @@ const UploadPhoto = ({ slug }) => {
 
         <div>
           <label
-            htmlFor="photo"
+           
             className="mb-1 block text-sm font-medium text-gray-700"
           >
             Fotografija

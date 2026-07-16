@@ -1,5 +1,5 @@
-import { Event } from '../models/event.model.js'
-import { Photo } from '../models/photo.model.js'
+import  Event  from '../models/event.model.js'
+import  Photo  from '../models/photo.model.js'
 
 export const ownerMiddleware = async (req, res, next) => {
   try {
